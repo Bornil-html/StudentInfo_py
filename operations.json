@@ -1,0 +1,20 @@
+
+{
+  "Student 1":
+       {
+        "Name": "Walter White",
+        "Roll_no": 17,
+        "Maths": 87,
+        "Physics": 65,
+        "Chemistry": 74
+       },
+    "Student 2":
+       {
+        "Name": "Skyler",
+        "Roll_no": 38,
+        "Maths": 90,
+        "Physics": 87,
+        "Chemistry": 88
+       }
+  
+}
